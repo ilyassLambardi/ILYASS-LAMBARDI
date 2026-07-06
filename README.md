@@ -12,7 +12,15 @@
 ![](https://github-readme-stats.shion.dev/api?username=ILYASS LAMBARDI&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=ILYASS LAMBARDI&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ILYASS LAMBARDI&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 🚀 Featured Projects
 
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ILYASS-LAMBARDI&repo=project-name&theme=tokyonight)](https://github.com/ILYASS-LAMBARDI/project-name)
+
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ILYASS-LAMBARDI&repo=another-project&theme=tokyonight)](https://github.com/ILYASS-LAMBARDI/another-project)
+
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ILYASS-LAMBARDI&repo=ml-project&theme=tokyonight)](https://github.com/ILYASS-LAMBARDI/ml-project)
+
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ILYASS-LAMBARDI&repo=sql-portfolio&theme=tokyonight)](https://github.com/ILYASS-LAMBARDI/sql-portfolio)
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=ILYASS LAMBARDI&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
 
